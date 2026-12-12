@@ -1,4 +1,4 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
 
 :root { color-scheme: dark; font-family: 'Outfit', sans-serif; color: #f8f7ff; background: #100915; --bg: #100915; --mid: #381a3f; --glow-a: #ff5bba; --glow-b: #ffad63; --panel-a: #48234ee8; --panel-b: #26172de8; --tile: #ffffff0b; --text: #fff3fb; --muted: #e6b8d5; --line: #ffffff34; --swatch: linear-gradient(135deg, #ff5bba, #ffad63); }
 * { box-sizing: border-box; }
@@ -55,6 +55,17 @@ body { min-width: 320px; margin: 0; }
 .link:is(:hover, :focus-visible) { background: #91b8ff10; border-color: #91b8ff40; }
 .link:is(:hover, :focus-visible) .link-icon { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 40%, transparent); background: color-mix(in srgb, var(--accent) 14%, #111c30); box-shadow: 0 8px 28px color-mix(in srgb, var(--accent) 20%, transparent); }
 .footer span { color: #8bb5ff; }
+@media (min-width: 768px) {
+  .profile { width: min(100%, 960px); }
+  .links { gap: 18px; padding: 22px; border-radius: 34px; }
+  .link { width: 148px; min-height: 158px; gap: 15px; padding: 20px 12px 17px; border-radius: 24px; }
+  .link-icon { width: 76px; height: 76px; border-radius: 24px; font-size: 34px; }
+  .link-icon svg { width: 35px; height: 35px; }
+  .link-title { font-size: 17px; }
+  .clock { gap: 13px; margin-bottom: 32px; padding: 11px 18px; font-size: 15px; }
+  .clock::before { width: 8px; height: 8px; }
+  .footer { margin-top: 36px; font-size: 15px; }
+}
 
 
 
