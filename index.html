@@ -1,9 +1,27 @@
-<!DOCTYPE html>
-<html>
-<head>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090f0c" />
+    <meta name="description" content="Find me around the internet." />
     <title>lostmeow</title>
-</head>
-<body>
-    Hi
-</body>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="glow glow-one" aria-hidden="true"></div>
+      <div class="glow glow-two" aria-hidden="true"></div>
+
+      <section class="profile">
+        <div class="clock" aria-label="Current time in the UK">
+          <span class="clock-label">lostmeow time</span>
+          <time id="uk-time">--:--</time>
+        </div>
+        <nav class="links" id="links" aria-label="Social links"></nav>
+        <p class="footer">lostmeow loves you <span aria-label="heart">♥</span></p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
 </html>
