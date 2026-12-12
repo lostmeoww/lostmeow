@@ -1,0 +1,18 @@
+﻿{
+
+  "links": [
+  {
+    "title": "YouTube",
+    "url": "https://www.youtube.com/@lostmeowlol",
+    "icon": "youtube",
+    "color": "#ff0033"
+  },
+  {
+    "title": "Discord",
+    "url": "https://discord.gg/q3P328n4Ry",
+    "icon": "discord",
+    "color": "#5865f2"
+  }
+  ]
+}
+
