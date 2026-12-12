@@ -22,6 +22,31 @@ function resetTilt() {
 container.addEventListener("pointerleave", resetTilt);
 container.addEventListener("pointercancel", resetTilt);
 motion.addEventListener("change", resetTilt);
+
+const typedMessage = document.querySelector(".typed-message");
+const message = typedMessage.textContent;
+const typedVisible = document.createElement("span");
+typedVisible.className = "typed-visible";
+typedMessage.replaceChildren(typedVisible);
+let typingTimer;
+let letter = 0;
+function finishTyping() {
+  clearTimeout(typingTimer);
+  typedVisible.textContent = message;
+  typedMessage.classList.add("typing-finished");
+}
+function typeLetter() {
+  typedVisible.textContent = message.slice(0, ++letter);
+  if (letter === message.length) {
+    typingTimer = setTimeout(finishTyping, 700);
+    return;
+  }
+  const pause = message[letter - 1] === " " ? 160 : [85, 110, 75, 95][letter % 4];
+  typingTimer = setTimeout(typeLetter, pause);
+}
+if (motion.matches) finishTyping();
+else typingTimer = setTimeout(typeLetter, 500);
+motion.addEventListener("change", () => { if (motion.matches) finishTyping(); });
 const clock = document.querySelector("#uk-time");
 const ukTime = new Intl.DateTimeFormat("en-GB", {
   timeZone: "Europe/London",
