@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
 
 :root { color-scheme: dark; font-family: 'Outfit', sans-serif; color: #f8f7ff; background: #100915; --bg: #100915; --mid: #381a3f; --glow-a: #ff5bba; --glow-b: #ffad63; --panel-a: #48234ee8; --panel-b: #26172de8; --tile: #ffffff0b; --text: #fff3fb; --muted: #e6b8d5; --line: #ffffff34; --swatch: linear-gradient(135deg, #ff5bba, #ffad63); }
 * { box-sizing: border-box; }
